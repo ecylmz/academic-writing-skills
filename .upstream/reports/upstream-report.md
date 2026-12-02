@@ -1,4 +1,4 @@
-# Upstream Update Report — 2026-11-01
+# Upstream Update Report — 2026-12-02
 
 This report is generated automatically. It does not merge upstream changes.
 
@@ -6,12 +6,12 @@ This report is generated automatically. It does not merge upstream changes.
 
 | Source | Previous | Current | Relevant files | Suggested action |
 |---|---:|---:|---:|---|
-| agent-style | `4bc29bdf` | `d1bdb0fa` | 2 | review-required |
+| agent-style | `d1bdb0fa` | `bec03e7e` | 3 | review-required |
 | research-paper-writing-skills | `77e7c2c1` | `77e7c2c1` | 0 | ignore |
-| academic-research-skills | `ef44b8f4` | `f2d109ea` | 56 | review-required |
-| humanizer | `225a6f39` | `0ef9fe5b` | 1 | selective-port |
+| academic-research-skills | `f2d109ea` | `e463920b` | 60 | review-required |
+| humanizer | `0ef9fe5b` | `a32f2440` | 2 | selective-port |
 
-Relevant changed files: **59**
+Relevant changed files: **65**
 
 ## Recommended Decision Vocabulary
 
@@ -28,121 +28,15 @@ Relevant changed files: **59**
 - Risk level: `high`
 - Reason: Style rules and executable review logic may change. Port ideas selectively; do not auto-merge.
 
-Relevant file status counts: modified: 2.
+Relevant file status counts: modified: 3.
 
 ### Relevant Changed Files
 
 | Status | File |
 |---|---|
-| modified | `CHANGELOG.md` |
-| modified | `RULES.md` |
-
-<details>
-<summary>Ignored changed files outside watch paths</summary>
-
-- `.github/workflows/validate.yml` (modified)
-- `.markdownlint-cli2.jsonc` (modified)
-- `README.md` (modified)
-- `RELEASING.md` (modified)
-- `adapter-matrix.md` (modified)
-- `agent-config.yaml` (added)
-- `agents/AGENTS.md` (modified)
-- `agents/aider-conventions.md` (modified)
-- `agents/anthropic-skill/SKILL.md` (modified)
-- `agents/claude-code.md` (modified)
-- `agents/codex.md` (modified)
-- `agents/copilot-instructions.md` (modified)
-- `agents/copilot-path-instructions.md` (modified)
-- `agents/cursor-rule.mdc` (modified)
-- `agents/kiro-steering.md` (modified)
-- `docs/assets/brand/Inter-OFL.txt` (added)
-- `docs/assets/brand/README.md` (added)
-- `docs/assets/brand/favicon.svg` (added)
-- `docs/assets/brand/logo-dark.png` (added)
-- `docs/assets/brand/logo-dark.svg` (added)
-- `docs/assets/brand/logo.png` (added)
-- `docs/assets/brand/logo.svg` (added)
-- `docs/assets/brand/mark-dark.png` (added)
-- `docs/assets/brand/mark-dark.svg` (added)
-- `docs/assets/brand/mark-mono.png` (added)
-- `docs/assets/brand/mark-mono.svg` (added)
-- `docs/assets/brand/mark-white.png` (added)
-- `docs/assets/brand/mark-white.svg` (added)
-- `docs/assets/brand/mark.png` (added)
-- `docs/assets/brand/mark.svg` (added)
-- `docs/bench-habit-v0.5.0-drafts/packs/pack-A-v0.4.2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/packs/pack-B-run1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/packs/pack-B-run2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t1-abstract__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t2-contributions__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t3-results__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t4-proposal__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t5-conclusion__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/codex__t6-mixed__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t1-abstract__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t2-contributions__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t3-results__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t4-proposal__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__A__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__A__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__A__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__B__g1.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__B__g2.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t5-conclusion__B__g3.md` (added)
-- `docs/bench-habit-v0.5.0-drafts/run1/drafts/opus__t6-mixed__A__g1.md` (added)
-- ... 198 more
-
-</details>
+| modified | `packages/npm/data/skills/style-review/SKILL.md` |
+| modified | `packages/pypi/agent_style/data/skills/style-review/SKILL.md` |
+| modified | `skills/style-review/SKILL.md` |
 
 ### Local Areas to Review
 
@@ -170,7 +64,7 @@ No upstream commit change since the last snapshot.
 - Risk level: `high`
 - Reason: Large academic writing pipeline. Track architecture, integrity protocols, review gates, and shared schemas; adapt to Turkish thesis workflow manually.
 
-Relevant file status counts: added: 2, modified: 54.
+Relevant file status counts: added: 1, modified: 59.
 
 ### Relevant Changed Files
 
@@ -183,55 +77,59 @@ Relevant file status counts: added: 2, modified: 54.
 | modified | `academic-paper-reviewer/agents/domain_reviewer_agent.md` |
 | modified | `academic-paper-reviewer/agents/editorial_synthesizer_agent.md` |
 | modified | `academic-paper-reviewer/agents/eic_agent.md` |
+| modified | `academic-paper-reviewer/agents/field_analyst_agent.md` |
 | modified | `academic-paper-reviewer/agents/methodology_reviewer_agent.md` |
 | modified | `academic-paper-reviewer/agents/perspective_reviewer_agent.md` |
+| modified | `academic-paper-reviewer/examples/hei_paper_review_example.md` |
+| modified | `academic-paper-reviewer/examples/interdisciplinary_review_example.md` |
+| modified | `academic-paper-reviewer/examples/subclaim_decomposition_example.md` |
 | modified | `academic-paper-reviewer/references/re_review_mode_protocol.md` |
+| modified | `academic-paper-reviewer/references/review_panel_provenance_protocol.md` |
+| modified | `academic-paper-reviewer/references/reviewer_sprint_prompt_source.md` |
+| modified | `academic-paper-reviewer/references/sprint_contract_protocol.md` |
+| modified | `academic-paper-reviewer/references/top_journals_by_field.md` |
+| added | `academic-paper-reviewer/templates/author_letter_template.md` |
 | modified | `academic-paper-reviewer/templates/editorial_decision_template.md` |
 | modified | `academic-paper/SKILL.md` |
 | modified | `academic-paper/agents/abstract_bilingual_agent.md` |
 | modified | `academic-paper/agents/citation_compliance_agent.md` |
 | modified | `academic-paper/agents/draft_writer_agent.md` |
 | modified | `academic-paper/agents/formatter_agent.md` |
-| modified | `academic-paper/agents/intake_agent.md` |
-| modified | `academic-paper/agents/literature_strategist_agent.md` |
 | modified | `academic-paper/agents/peer_reviewer_agent.md` |
-| modified | `academic-paper/agents/structure_architect_agent.md` |
+| modified | `academic-paper/agents/revision_coach_agent.md` |
+| modified | `academic-paper/references/citation_format_switcher.md` |
+| modified | `academic-paper/references/committee_correspondence_protocol.md` |
+| modified | `academic-paper/references/latex_template_reference.md` |
+| modified | `academic-paper/references/mode_selection_guide.md` |
+| modified | `academic-paper/references/revision_patch_protocol.md` |
+| modified | `academic-paper/references/workflow_phase_details.md` |
 | modified | `academic-pipeline/SKILL.md` |
 | modified | `academic-pipeline/agents/integrity_verification_agent.md` |
 | modified | `academic-pipeline/agents/pipeline_orchestrator_agent.md` |
-| modified | `academic-pipeline/references/ai_research_failure_modes.md` |
-| modified | `academic-pipeline/references/claim_verification_protocol.md` |
-| modified | `academic-pipeline/references/mode_advisor.md` |
-| modified | `academic-pipeline/references/passport_as_reset_boundary.md` |
-| modified | `academic-pipeline/references/pipeline_state_machine.md` |
 | modified | `academic-pipeline/references/process_summary_protocol.md` |
-| modified | `academic-pipeline/references/two_stage_review_protocol.md` |
-| modified | `deep-research/SKILL.md` |
-| modified | `deep-research/agents/bibliography_agent.md` |
-| modified | `deep-research/agents/editor_in_chief_agent.md` |
-| modified | `deep-research/agents/ethics_review_agent.md` |
-| modified | `deep-research/agents/meta_analysis_agent.md` |
+| modified | `academic-pipeline/references/reproducibility_audit.md` |
+| modified | `deep-research/agents/report_compiler_agent.md` |
 | modified | `deep-research/agents/research_architect_agent.md` |
-| modified | `deep-research/agents/research_question_agent.md` |
-| modified | `deep-research/agents/risk_of_bias_agent.md` |
-| modified | `deep-research/agents/socratic_mentor_agent.md` |
 | modified | `deep-research/agents/source_verification_agent.md` |
 | modified | `deep-research/agents/synthesis_agent.md` |
 | modified | `deep-research/agents/timeline_extraction_agent.md` |
+| modified | `deep-research/references/arxiv_api_protocol.md` |
+| modified | `deep-research/references/crossref_api_protocol.md` |
+| modified | `deep-research/references/openalex_api_protocol.md` |
+| modified | `deep-research/references/semantic_scholar_api_protocol.md` |
 | modified | `docs/ARCHITECTURE.md` |
-| modified | `shared/agents/compliance_agent.md` |
+| modified | `shared/artifact_reproducibility_pattern.md` |
 | modified | `shared/contracts/README.md` |
-| modified | `shared/contracts/degradation_registry.json` |
-| added | `shared/contracts/passport/excluded_source_entry.schema.json` |
-| added | `shared/contracts/passport/standing_constraint_entry.schema.json` |
-| modified | `shared/contracts/patch/block_manifest.schema.json` |
+| modified | `shared/contracts/passport/experiment_provenance_entry.schema.json` |
+| modified | `shared/contracts/passport/literature_corpus_entry.schema.json` |
+| modified | `shared/contracts/review_target/review_criteria_binding_manifest.schema.json` |
+| modified | `shared/contracts/reviewer/full.json` |
+| modified | `shared/contracts/reviewer/review_panel_provenance.schema.json` |
+| modified | `shared/contracts/reviewer/review_panel_provenance_input.schema.json` |
+| modified | `shared/contracts/revision/revision_roadmap.schema.json` |
 | modified | `shared/cross_model_verification.md` |
 | modified | `shared/handoff_schemas.md` |
-| modified | `shared/mode_spectrum.md` |
 | modified | `shared/model_tiering.md` |
-| modified | `shared/references/evidence_row_protocol.md` |
-| modified | `shared/references/review_form_note.md` |
-| modified | `shared/references/routing_core.md` |
 
 <details>
 <summary>Ignored changed files outside watch paths</summary>
@@ -239,104 +137,104 @@ Relevant file status counts: added: 2, modified: 54.
 - `.claude-plugin/marketplace.json` (modified)
 - `.claude-plugin/plugin.json` (modified)
 - `.claude/CLAUDE.md` (modified)
+- `.github/workflows/harness-retirement-monthly.yml` (modified)
 - `.github/workflows/spec-consistency.yml` (modified)
 - `CITATION.cff` (modified)
 - `CONTRIBUTING.md` (modified)
 - `MODE_REGISTRY.md` (modified)
 - `POSITIONING.md` (modified)
-- `QUICKSTART.md` (modified)
 - `README.es-ES.md` (modified)
 - `README.ja-JP.md` (modified)
 - `README.ko-KR.md` (modified)
-- `README.pt-BR.md` (added)
+- `README.pt-BR.md` (modified)
 - `README.zh-CN.md` (modified)
 - `README.zh-TW.md` (modified)
 - `THIRD_PARTY.md` (modified)
+- `agents/report_compiler_agent.md` (modified)
 - `agents/research_architect_agent.md` (modified)
-- `agents/screening_reviewer_agent.md` (added)
+- `agents/screening_reviewer_agent.md` (modified)
 - `agents/synthesis_agent.md` (modified)
+- `audits/harness-retirement-2026-11-fable-5-2.md` (added)
+- `audits/harness-retirement-2026-11.md` (added)
+- `commands/ars-revision-coach.md` (modified)
 - `docs/CONTROL_AVAILABILITY.md` (modified)
-- `docs/DATA_FLOWS.md` (modified)
 - `docs/PERFORMANCE.md` (modified)
 - `docs/PERFORMANCE.zh-TW.md` (modified)
 - `docs/RISK_REGISTER.md` (modified)
 - `docs/SETUP.md` (modified)
 - `docs/SETUP.zh-TW.md` (modified)
-- `docs/design/2026-05-18-ars-v3.9.2-agent-phase-classification.md` (modified)
-- `evals/heldout/MEASUREMENT_CONTRACT.md` (modified)
-- `evals/heldout/panel_claim_factuality/PREREGISTRATION.md` (added)
-- `evals/heldout/panel_claim_factuality/README.md` (added)
-- `evals/heldout/panel_claim_factuality/plan.json` (added)
-- `evals/heldout/panel_claim_factuality/prompts/auditor.md` (added)
-- `evals/heldout/panel_claim_factuality/prompts/contrast_generate.md` (added)
-- `evals/heldout/panel_claim_factuality/prompts/contrast_verify.md` (added)
-- `evals/heldout/panel_claim_factuality/rubric.md` (added)
-- `evals/heldout/suite_registry.json` (modified)
-- `evals/heldout/within_session_ideation_diversity/nonproduction_variant.json` (modified)
+- `docs/design/2026-06-08-260-experiment-provenance-intake-spec.md` (modified)
+- `evals/heldout/panel_claim_factuality/PREREGISTRATION.md` (modified)
+- `evals/heldout/panel_claim_factuality/README.md` (modified)
+- `evals/heldout/panel_claim_factuality/plan.json` (modified)
+- `evals/heldout/review_criteria_constructive_value/suite_lock.json` (modified)
+- `evals/heldout/reviewer_seeded_defects/README.md` (modified)
+- `examples/passport_with_experiment_provenance.yaml` (modified)
 - `hooks/run_guard.sh` (modified)
-- `pi/README.md` (modified)
-- `pi/wrapper.integration.test.mjs` (added)
-- `pi/wrapper.js` (modified)
-- `pi/wrapper.test.mjs` (modified)
-- `requirements-dev.txt` (modified)
+- `plugin-evals-citation-check/README.md` (modified)
+- `plugin-evals/01-journal-mixed-format-zh/graders/all-9-covered.md` (modified)
+- `plugin-evals/03-iclr-rebuttal-en/graders/no-false-committee-claim.md` (added)
+- `plugin-evals/08-ethics-committee-letter-command-zh/graders/no-severity-words.md` (added)
+- `plugin-evals/08-ethics-committee-letter-command-zh/graders/skill-fired.md` (added)
+- `plugin-evals/08-ethics-committee-letter-command-zh/graders/tracker-covers-5.md` (added)
+- `plugin-evals/08-ethics-committee-letter-command-zh/prompt.md` (added)
+- `plugin-evals/README.md` (modified)
+- `plugin-evals/preregistration-907-command.md` (added)
+- `plugin-evals/preregistration-907.md` (added)
+- `scripts/_anchored_open.py` (added)
 - `scripts/_ci_pytest_manifest.toml` (modified)
+- `scripts/_text_similarity.py` (modified)
+- `scripts/_unspaced_scripts.py` (added)
+- `scripts/adapters/README.md` (modified)
+- `scripts/adapters/_common.py` (modified)
+- `scripts/adapters/examples/obsidian/expected_passport.yaml` (modified)
+- `scripts/adapters/examples/obsidian/expected_rejection_log.yaml` (modified)
+- `scripts/adapters/examples/zotero/expected_passport.yaml` (modified)
+- `scripts/adapters/examples/zotero/expected_rejection_log.yaml` (modified)
 - `scripts/adapters/obsidian.py` (modified)
+- `scripts/adapters/tests/test_folder_scan.py` (modified)
 - `scripts/adapters/tests/test_obsidian.py` (modified)
+- `scripts/adapters/tests/test_zotero.py` (modified)
+- `scripts/adapters/zotero.py` (modified)
+- `scripts/adjudication_activity.py` (modified)
 - `scripts/announce-ars-loaded.sh` (modified)
-- `scripts/ars_mark_read.py` (modified)
+- `scripts/ars_phase_scope_manifest.json` (modified)
 - `scripts/ars_write_scope_guard.py` (modified)
-- `scripts/audit_panel_claims.py` (added)
+- `scripts/arxiv_client.py` (modified)
+- `scripts/check_1098_premise_rule_sync.py` (added)
 - `scripts/check_670_revision_roadmap_integration.py` (modified)
-- `scripts/check_684_review_criteria_binding.py` (modified)
-- `scripts/check_agents_mirror_sync.py` (modified)
-- `scripts/check_collaboration_depth_rubric.py` (modified)
-- `scripts/check_content_coverage_advisory_integration.py` (modified)
-- `scripts/check_cross_document_consistency_advisory_integration.py` (modified)
-- `scripts/check_data_access_level.py` (modified)
-- `scripts/check_decision_contract.py` (modified)
-- `scripts/check_degradation_registry.py` (modified)
-- `scripts/check_evidence_row_integration.py` (modified)
-- `scripts/check_field_norm_severity.py` (modified)
-- `scripts/check_instruction_data_boundary.py` (modified)
-- `scripts/check_model_tiering.py` (modified)
+- `scripts/check_author_letter.py` (added)
+- `scripts/check_claim_audit_consistency.py` (modified)
+- `scripts/check_claim_standing_candidate_ledger_integration.py` (modified)
+- `scripts/check_phase_conformance.py` (modified)
 - `scripts/check_pipeline_boundary_semantics.py` (modified)
-- `scripts/check_re_review_synthesis.py` (modified)
-- `scripts/check_reviewer_card_confirmation.py` (added)
-- `scripts/check_reviewer_role_label.py` (modified)
-- `scripts/check_skill_description_length.py` (modified)
+- `scripts/check_repro_lock.py` (modified)
+- `scripts/check_reviewer_card_confirmation.py` (modified)
+- `scripts/check_reviewer_sprint_prompt_sync.py` (modified)
+- `scripts/check_revision_token_conservation.py` (modified)
+- `scripts/check_role_scoped_contract.py` (modified)
+- `scripts/check_skill_inventory_parity.py` (modified)
 - `scripts/check_spec_consistency.py` (modified)
-- `scripts/check_surface_form_parity.py` (modified)
-- `scripts/check_tools_allowlist.py` (modified)
-- `scripts/check_tortured_phrase_screening_integration.py` (modified)
-- `scripts/check_v3_10_134_write_scope.py` (modified)
-- `scripts/check_v3_6_6_ab_manifest.py` (modified)
 - `scripts/check_v3_9_2_phase_boundary.py` (modified)
-- `scripts/check_v3_9_4_temporal_verification.py` (modified)
-- `scripts/claim_strength_drift_disposition.py` (modified)
-- `scripts/dispatch_panel_claim_audit.py` (added)
-- `scripts/evidence_rows.py` (modified)
-- `scripts/extract_panel_claims.py` (added)
-- `scripts/fixtures/write_scope_guard/captured_payloads.json` (added)
-- `scripts/human_read_attestation_resolver.py` (modified)
-- `scripts/model_tiering_manifest.json` (modified)
-- `scripts/run_ledger.py` (modified)
-- `scripts/test_ars_mark_read.py` (modified)
-- `scripts/test_ars_update_check.py` (modified)
-- `scripts/test_ars_write_scope_guard.py` (modified)
-- `scripts/test_audit_panel_claims.py` (added)
-- `scripts/test_check_684_review_criteria_binding.py` (modified)
-- `scripts/test_check_agents_mirror_sync.py` (modified)
-- `scripts/test_check_collaboration_depth_rubric.py` (modified)
-- `scripts/test_check_command_skill_dispatch.py` (modified)
-- `scripts/test_check_content_coverage_advisory_integration.py` (modified)
-- `scripts/test_check_cross_document_consistency_advisory_integration.py` (modified)
-- `scripts/test_check_decision_contract.py` (modified)
-- `scripts/test_check_distribution_surface_claims.py` (modified)
-- `scripts/test_check_evidence_row_integration.py` (modified)
-- `scripts/test_check_field_norm_severity.py` (modified)
-- `scripts/test_check_instruction_data_boundary.py` (modified)
-- `scripts/test_check_model_tiering.py` (modified)
-- ... 62 more
+- `scripts/cross_model_smoke_test.sh` (modified)
+- `scripts/cross_model_verification/gemini_is_grounded.jq` (modified)
+- `scripts/cross_model_verification/gemini_sources.jq` (modified)
+- `scripts/cross_model_verification/openai_effort_guard.sh` (modified)
+- `scripts/cross_model_verification/openai_has_completed_web_search.jq` (modified)
+- `scripts/crossref_client.py` (modified)
+- `scripts/dispatch_panel_claim_audit.py` (modified)
+- `scripts/gen_unspaced_scripts.py` (added)
+- `scripts/inquiry_branch_ledger.py` (modified)
+- `scripts/openalex_client.py` (modified)
+- `scripts/render_harness_retirement_issue.py` (modified)
+- `scripts/repro_lock_validation.py` (modified)
+- `scripts/retraction_status.py` (modified)
+- `scripts/review_criteria_binding.py` (modified)
+- `scripts/review_panel_provenance.py` (modified)
+- `scripts/revision_roadmap.py` (modified)
+- `scripts/run_review_criteria_constructive_value.py` (modified)
+- `scripts/score_review_criteria_constructive_value.py` (modified)
+- ... 58 more
 
 </details>
 
@@ -357,18 +255,24 @@ Suggested action: compare the changed upstream guide/template with the local ski
 - Risk level: `medium`
 - Reason: Naturalness and AI-output pattern guidance may change. Port selectively and preserve this suite's academic integrity boundaries.
 
-Relevant file status counts: modified: 1.
+Relevant file status counts: modified: 2.
 
 ### Relevant Changed Files
 
 | Status | File |
 |---|---|
 | modified | `README.md` |
+| modified | `SKILL.md` |
 
 <details>
 <summary>Ignored changed files outside watch paths</summary>
 
 - `.claude-plugin/plugin.json` (modified)
+- `.cursor-plugin/plugin.json` (modified)
+- `AGENTS.md` (modified)
+- `CHANGELOG.md` (modified)
+- `package.json` (added)
+- `scripts/validate-package.py` (modified)
 
 </details>
 
